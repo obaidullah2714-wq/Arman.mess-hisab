@@ -1,0 +1,27 @@
+{
+  "name": "মেস হিসাব",
+  "short_name": "মেস হিসাব",
+  "description": "মেসের বাজার, সদস্য আসা-যাওয়া ও মাস শেষের দেনা-পাওনার হিসাব",
+  "lang": "bn",
+  "dir": "ltr",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#f3f5f2",
+  "theme_color": "#0b6b57",
+  "icons": [
+    {
+      "src": "icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
